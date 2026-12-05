@@ -1,25 +1,11 @@
 {
-  "name": "ከች (Kech) Delivery & ጨዋታ",
-  "short_name": "ከች Kech",
-  "description": "Addis Ababa Fast Delivery, Stores & Coin Arcade",
-  "start_url": "./index.html",
-  "scope": "./",
+  "id": "/msana-app/index.html",
+  "name": "ከች Customers",
+  "short_name": "ከች Customers",
+  "start_url": "/msana-app/index.html",
+  "scope": "/msana-app/index.html",
   "display": "standalone",
-  "orientation": "portrait",
   "background_color": "#f8fafc",
-  "theme_color": "#1b4332",
-  "icons": [
-    {
-      "src": "icon-customer.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any maskable"
-    },
-    {
-      "src": "icon-customer.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
-    }
-  ]
+  "theme_color": "#0284c7",
+  "icons": [{ "src": "icon-customer.png", "sizes": "512x512", "type": "image/png" }]
 }

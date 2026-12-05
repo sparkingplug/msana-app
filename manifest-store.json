@@ -1,1 +1,11 @@
-{"name":"ከች Store Portal","short_name":"ከች Store","start_url":"./store.html","display":"standalone","background_color":"#f8fafc","theme_color":"#0284c7","icons":[{"src":"icon-store.png","sizes":"512x512","type":"image/png"}]}
+{
+  "id": "/msana-app/store.html",
+  "name": "ከች Store",
+  "short_name": "ከች Store",
+  "start_url": "/msana-app/store.html",
+  "scope": "/msana-app/store.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0284c7",
+  "icons": [{ "src": "icon-store.png", "sizes": "512x512", "type": "image/png" }]
+}

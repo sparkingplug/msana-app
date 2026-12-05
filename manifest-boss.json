@@ -1,1 +1,11 @@
-{"name":"ከች Boss","short_name":"ከች Boss","start_url":"./boss.html","display":"standalone","background_color":"#f8fafc","theme_color":"#0f172a","icons":[{"src":"icon-boss.png","sizes":"512x512","type":"image/png"}]}
+{
+  "id": "/msana-app/boss.html",
+  "name": "ከች Boss",
+  "short_name": "ከች Boss",
+  "start_url": "/msana-app/boss.html",
+  "scope": "/msana-app/boss.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "icons": [{ "src": "icon-boss.png", "sizes": "512x512", "type": "image/png" }]
+}
